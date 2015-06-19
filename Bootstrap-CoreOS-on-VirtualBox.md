@@ -40,7 +40,7 @@ To bootstrap CoreOS on VirtualBox we need to accomplish next steps:
 
 * Go into **Storage** page, and insert **coreos_bootstrap.iso** into virtual drive
 
-![[VM_DISK]](http://img.ctrlv.in/img/15/06/19/5584277980c04.jpg)
+![VM_DISK](http://img.ctrlv.in/img/15/06/19/5584277980c04.jpg)
 
 * Also go into **Network** page, and make interface attached to **Bridged adapter** so Virtual Machine could be accessible from network, and can receive IP from local DHCP
 
@@ -48,4 +48,4 @@ To bootstrap CoreOS on VirtualBox we need to accomplish next steps:
 
 * Press **OK** and start VM
 
-![VM_Strat](http://img.ctrlv.in/img/15/06/19/5584289c2eed8.jpg)
+![VM_Strat](http://img.ctrlv.in/img/15/06/19/5584293d59992.jpg)
