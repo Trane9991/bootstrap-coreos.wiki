@@ -48,4 +48,4 @@ To bootstrap CoreOS on VirtualBox we need to accomplish next steps:
 
 * Press **OK** and start VM
 
-![VM_Strat](http://img.ctrlv.in/img/15/06/19/5584293d59992.jpg)
+![VM_Strat](http://img.ctrlv.in/img/15/06/19/55842cfaed22c.jpg)
